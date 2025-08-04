@@ -21,7 +21,7 @@ struct Pair {
 };
 
 //for UCS.
-//auto Index(const ValiantTuple& VT,const std::size_t In) {
+//const auto Index(const ValiantTuple& VT,const std::size_t In) const {
 //	return Pair{ VT.Values[In],VT.Types[In] };
 //}
 
