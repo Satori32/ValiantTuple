@@ -14,6 +14,17 @@ struct VariantTuple {
 };
 */
 
+template<class T>
+struct Pair {
+	T& A;
+	type& B;
+};
+
+//for UCS.
+//auto Index(const ValiantTuple& VT,const std::size_t In) {
+//	return Pair{ VT.Values[In],VT.Types[In] };
+//}
+
 //#define int Any 
 typedef int Any;
 
